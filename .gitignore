@@ -1,0 +1,69 @@
+# Framed .gitignore
+
+# Gradle
+.gradle/
+build/
+*/build/
+*/build/
+!gradle-wrapper.jar
+
+# Local configuration
+local.properties
+*.local.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+*.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jar
+*.so
+*.o
+*.lib
+*.aar
+*.ap_
+
+# Generated
+generated/
+out/
+release/
+
+# Test reports
+test-results/
+coverage/
+
+# Kotlin
+*.kotlin_module
+
+# Logs
+*.log
+
+# Cache
+*.cache
+.cache/
+
+# Android Studio profiles
+*.hprof
+
+# Keystores
+*.jks
+*.keystore
+
+# Build outputs
+app/release/
+app/debug/
