@@ -1,0 +1,1 @@
+# Framed keeps the default Android shrinker rules; release minification is disabled.
