@@ -29,7 +29,7 @@ class MainActivity : ComponentActivity() {
     private lateinit var root: FrameLayout
     private var previewView: PreviewView? = null
     private var imageCapture: ImageCapture? = null
-    private var camera: Camera? = null
+    private var camera: androidx.camera.core.Camera? = null
     private var gridVisible = true
     private var capturedBitmap: Bitmap? = null
     private var selectedPreset = "Original"
@@ -126,7 +126,7 @@ class MainActivity : ComponentActivity() {
         controls.addView(gallery, LinearLayout.LayoutParams(dp(86), dp(44)))
         val shutterWrap = FrameLayout(this)
         val shutter = FrameLayout(this).apply {
-            background = rounded(Color.WHITE, 100, 0x99FFFFFF)
+            background = rounded(Color.WHITE, 100, 0x99FFFFFF.toInt())
             elevation = dp(8).toFloat()
             setOnClickListener { capturePhoto() }
         }
